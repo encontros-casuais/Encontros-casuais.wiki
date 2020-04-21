@@ -1,0 +1,1 @@
+Neste momento estamos a iniciar o desenvolvimento de um novo sistema de interacção entre os usuário. Entretanto poderá acompanhar os desenvolvimentos da nossa [Encontros Casuais](https://www.namorocasual.com/)
